@@ -1,0 +1,18 @@
+[package]
+name = "kv-cli"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "kv-cli"
+path = "src/main.rs"
+
+[dependencies]
+kv-server = { path = "../kv-server" }
+tokio = { workspace = true }
+tonic = { workspace = true }
+prost = { workspace = true }
+anyhow = { workspace = true }
+clap = { version = "4.4", features = ["derive"] }

@@ -1,0 +1,17 @@
+C:\Users\akpel\Desktop\raft-kv-store\target\debug\deps\raft_consensus-cdbecf13b38acf12.d: raft-consensus\src\lib.rs raft-consensus\src\config.rs raft-consensus\src\errors.rs raft-consensus\src\log.rs raft-consensus\src\network.rs raft-consensus\src\node.rs raft-consensus\src\progress.rs raft-consensus\src\raft_state.rs raft-consensus\src\rpc.rs raft-consensus\src\state_machine.rs raft-consensus\src\storage.rs
+
+C:\Users\akpel\Desktop\raft-kv-store\target\debug\deps\raft_consensus-cdbecf13b38acf12.exe: raft-consensus\src\lib.rs raft-consensus\src\config.rs raft-consensus\src\errors.rs raft-consensus\src\log.rs raft-consensus\src\network.rs raft-consensus\src\node.rs raft-consensus\src\progress.rs raft-consensus\src\raft_state.rs raft-consensus\src\rpc.rs raft-consensus\src\state_machine.rs raft-consensus\src\storage.rs
+
+raft-consensus\src\lib.rs:
+raft-consensus\src\config.rs:
+raft-consensus\src\errors.rs:
+raft-consensus\src\log.rs:
+raft-consensus\src\network.rs:
+raft-consensus\src\node.rs:
+raft-consensus\src\progress.rs:
+raft-consensus\src\raft_state.rs:
+raft-consensus\src\rpc.rs:
+raft-consensus\src\state_machine.rs:
+raft-consensus\src\storage.rs:
+
+# env-dep:CARGO_PKG_VERSION=0.1.0
